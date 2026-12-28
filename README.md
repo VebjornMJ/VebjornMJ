@@ -1,4 +1,4 @@
-My name is Vebjørn, and I am a 15 year old coder.
+My name is Vebjørn.
 
 I know python, little bit of lua, and little bit of JS.
 Currently learning node.JS
